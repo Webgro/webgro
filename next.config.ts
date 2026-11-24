@@ -129,6 +129,7 @@ const legacyRedirects = async () => {
   const specificPosts: R[] = [
     // Old posts whose topic has a new article.
     r("/how-much-should-i-expect-to-pay-for-a-website-design", "/the-gro/how-much-does-a-website-cost-uk"),
+    r("/wordpress-vs-shopify-which-platform-is-right-for-your-business", "/the-gro/woocommerce-or-shopify"),
     r("/broadbridge-design-is-now-webgro", "/about"),
     r("/webgro-nominated-for-best-gardening-website-design-award-by-designrush", "/about"),
     r(
@@ -167,7 +168,6 @@ const legacyRedirects = async () => {
     "/how-to-add-a-user-to-your-google-my-business-listing",
     "/the-benefits-of-ecommerce-consultancy-for-small-businesses",
     "/essential-shopify-plugins-to-supercharge-your-online-store",
-    "/wordpress-vs-shopify-which-platform-is-right-for-your-business",
     "/how-to-optimise-your-shopify-store-for-mobile-users",
     "/boost-your-local-seo-tips-for-small-businesses",
     "/seo-best-practices-for-wordpress-a-beginners-guide",

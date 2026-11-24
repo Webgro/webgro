@@ -281,6 +281,11 @@ export const CASE_META: Record<string, Meta> = {
 };
 
 export const ARTICLE_META: Record<string, Meta> = {
+  "woocommerce-or-shopify": {
+    title: "WooCommerce vs Shopify: Which Suits a UK Business? | Webgro",
+    description:
+      "WooCommerce or Shopify for a UK business? An honest comparison of the costs to build and run, apps, hosting, ease of use, speed and SEO, and when each one fits.",
+  },
   "what-is-geo-aieo": {
     title: "What Is GEO (AIEO), and Does Your Business Need It? | Webgro",
     description:
