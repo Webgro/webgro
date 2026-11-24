@@ -1448,6 +1448,7 @@ const shopifySites: PvService = {
     {
       q: "Can you move us to Shopify from WooCommerce or Magento?",
       a: "Yes. We've moved shops from WooCommerce, Magento and WordPress to Shopify, as we did for Origin Architectural. A migration covers products, customers, order history where you need it, and a redirect for every old URL so you keep your rankings.",
+      link: { href: "/the-gro/woocommerce-or-shopify", label: "Read our guide: WooCommerce or Shopify, which suits a UK business?" },
     },
     {
       q: "Do we need Shopify Plus?",
@@ -1555,6 +1556,7 @@ const wordpressSites: PvService = {
     {
       q: "Can you build WooCommerce shops?",
       a: "Yes, where WooCommerce suits the business. For most shops selling online as their main business, we recommend Shopify.",
+      link: { href: "/the-gro/woocommerce-or-shopify", label: "Read our guide: WooCommerce or Shopify, which suits a UK business?" },
     },
   ],
   start: {
