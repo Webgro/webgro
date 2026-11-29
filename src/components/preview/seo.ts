@@ -48,7 +48,7 @@ export function pageMeta({
 
 export const PAGE_META = {
   home: {
-    title: "Web Design Bracknell | Shopify & WordPress Studio | Webgro",
+    title: "Webgro | Web Design Bracknell, Shopify & WordPress",
     description:
       "Web design in Bracknell, Berkshire: a small studio that builds and looks after Shopify and WordPress websites, with SEO, GEO and marketing alongside.",
   },
