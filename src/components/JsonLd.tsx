@@ -121,6 +121,7 @@ export function websiteLd() {
     "@id": `${SITE}/#website`,
     url: SITE,
     name: "Webgro",
+    alternateName: "webgro.co.uk",
     publisher: { "@id": `${SITE}/#org` },
     inLanguage: "en-GB",
   };
