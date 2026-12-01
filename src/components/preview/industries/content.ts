@@ -386,16 +386,16 @@ export const industries: Industry[] = [
     lower: "websites for charities",
     audience: "UK charities",
     meta: {
-      title: "Charity Websites and Free Website Applications | Webgro",
+      title: "Charity Website Design & Free Website Places | Webgro",
       description:
-        "We build one charity website for free each month, chosen from applications. Or work with us at normal rates: WordPress sites from £4,000, care plans from £55 a month.",
+        "Charity website design from a Bracknell studio. We build one charity website free each month, chosen from applications, and others at our normal rates.",
     },
     short: "A WordPress site for the JBVC Foundation. We build one charity website for free each month, and charities can apply.",
     hero: {
       lines: ["Websites for", "charities"],
       brush: "charities",
       intro:
-        "We designed and built the website for the JBVC Foundation, a charity that protects vulnerable children from criminal exploitation and violence. We take on one free charity project a month, chosen against our own criteria, and any charity can apply using the application form.",
+        "Charity website design from a four-person studio in Bracknell. We designed and built the website for the JBVC Foundation, a charity that protects vulnerable children from criminal exploitation and violence. We take on one free charity project a month, chosen against our own criteria, and any charity can apply using the application form.",
       primary: { label: "Apply for a free website", href: "#apply" },
       secondary: { label: "How it works", href: "#how" },
     },

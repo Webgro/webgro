@@ -1459,6 +1459,11 @@ const shopifySites: PvService = {
       a: "No. We build the theme for your shop. Bought themes carry code for features you'll never use, which slows the shop down and makes changes harder.",
     },
     {
+      q: "Do you look after the shop once it's live?",
+      a: "Yes, through a care plan. Every plan covers updates, backups and monitoring, and Shopify plans include time each month for changes. Plans run month to month.",
+      link: { href: "/care-plans", label: "See the Shopify care plans" },
+    },
+    {
       q: "Can you work on a shop someone else built?",
       a: "Yes. We start with an audit of the theme and the apps, then fix what's slowing the shop down before adding anything new.",
     },
@@ -1552,6 +1557,7 @@ const wordpressSites: PvService = {
     {
       q: "Do you host WordPress sites?",
       a: "Yes. Our WordPress care plans include hosting, updates, backups and monitoring, from £55 a month.",
+      link: { href: "/care-plans", label: "See the WordPress care plans" },
     },
     {
       q: "Can you build WooCommerce shops?",
