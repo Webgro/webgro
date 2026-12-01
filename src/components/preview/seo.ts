@@ -281,6 +281,11 @@ export const CASE_META: Record<string, Meta> = {
 };
 
 export const ARTICLE_META: Record<string, Meta> = {
+  "how-to-choose-a-shopify-agency": {
+    title: "How to Choose a Shopify Agency in the UK | Webgro",
+    description:
+      "How to choose a Shopify agency: what to settle first, how to check an agency's live shops, the questions to ask, and what the contract should say on ownership.",
+  },
   "woocommerce-or-shopify": {
     title: "WooCommerce vs Shopify: Which Suits a UK Business? | Webgro",
     description:
