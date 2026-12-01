@@ -2,9 +2,9 @@ import type { Faq } from "../services/content";
 
 /** Title and description for /care-plans. Kept here so seo.ts stays untouched. */
 export const CARE_META = {
-  title: "Website Care Plans for Shopify & WordPress | Webgro",
+  title: "WordPress & Shopify Care Plans, Website Maintenance | Webgro",
   description:
-    "Monthly care plans for WordPress and Shopify sites, from £55 a month. WordPress plans include hosting. Shopify plans include time for changes. Month to month.",
+    "Website care plans for WordPress and Shopify sites, from £55 a month: updates, backups and monitoring. WordPress plans include hosting. Month to month.",
 };
 
 export const CARE_PATH = "/care-plans";
@@ -317,6 +317,10 @@ export const careForYou = {
 };
 
 export const careFaqs: Faq[] = [
+  {
+    q: "Is a care plan the same as website maintenance?",
+    a: "Yes. Care plan and website maintenance package are two names for the same thing. You pay a fixed monthly fee, and we cover updates, backups and monitoring. WordPress plans include hosting, and Shopify plans include time each month for changes.",
+  },
   {
     q: "What counts as a change?",
     a: `Most small jobs you'd ask a developer for: editing text and images, adding a page from an existing template, new banners, small layout changes, setting up a plugin or app, and fixing bugs. On a Shopify plan these come out of your monthly time. On a WordPress plan they're charged at £${HOURLY_RATE} an hour, quoted before we start. Bigger pieces of work, like a new section of the site or a custom feature, we'll quote for separately.`,
