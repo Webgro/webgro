@@ -790,11 +790,19 @@ export const articles: Article[] = [
     body: [
       {
         type: "p",
+        text: "Vibe coding means describing what you want to an AI tool and shipping the code it writes without reading it. It's fine for throwaway scripts, prototypes, internal tools with one user and early MVPs. Once customers pay you or their data sits in the system, someone who can read the code has to check each change before it goes live.",
+      },
+      {
+        type: "p",
         text: "Andrej Karpathy coined 'vibe coding' in February 2025: 'fully give in to the vibes, embrace exponentials, and forget that the code even exists.' You describe what you want, the AI writes it, you ship it without reading the diff. Eighteen months later, it's the dominant way the indie web ships. Lovable, Bolt, v0, Cursor's agent mode, Replit Agent, Claude Code without read-the-diff discipline. Anyone with a prompt and a credit card has a working app by lunch.",
       },
       {
         type: "p",
         text: "At Webgro, we don't write client code this way. The builds we ship are written by engineers, line by line. We use AI heavily, but in a different place: the maintenance, marketing, automation, and reporting that surrounds a website. This piece is about why that line sits where it does.",
+      },
+      {
+        type: "p",
+        text: "If you've taken over an app built this way, our [automation and AI](/services/automation-ai) work starts with an audit of the code before we agree what to fix.",
       },
 
       { type: "h2", text: "What it actually is" },
@@ -940,6 +948,10 @@ export const articles: Article[] = [
     body: [
       {
         type: "p",
+        text: "The AI work that has paid off for our clients in 2026 is routine. Suggested product tags on import, first drafts of campaign emails from a one-line brief and a monthly list of blog posts losing rank have each taken over a task people were already doing every week, with a person approving the output before it's used.",
+      },
+      {
+        type: "p",
         text: "Every AI hot take is about agents, autonomous workflows, or whatever's on the front page of Hacker News this morning. The wins we've actually shipped for clients in 2026 are far more boring. They're also the ones that compound.",
       },
       {
@@ -1045,6 +1057,10 @@ export const articles: Article[] = [
         type: "p",
         text: "If the answer is no, the integration is a vanity build dressed up as a productivity tool. Walk away.",
       },
+      {
+        type: "p",
+        text: "It's the first question we ask on any [automation and AI](/services/automation-ai) project.",
+      },
 
       { type: "h2", text: "Optimise for compounding, not for demos" },
       {
@@ -1070,6 +1086,10 @@ export const articles: Article[] = [
     heroImage: "/articles/seo-ai-overviews.jpg",
     relatedService: "seo",
     body: [
+      {
+        type: "p",
+        text: "Since AI Overviews arrived, Google answers many 'what is' and 'how does' searches on the results page and fewer people click through to a site for them. Searches with buying intent, brand searches, local searches and detailed comparisons still send clicks. What's worth doing now is getting cited in AI answers, building pages that match buying intent, and measuring revenue rather than traffic.",
+      },
       {
         type: "p",
         text: "Google's AI Overviews changed organic search. We have twelve months of client data to say how much, and the short version is this: traffic didn't evaporate, but the queries that still send clicks are very different from the ones SEO teams were optimising for three years ago.",
@@ -1188,6 +1208,10 @@ export const articles: Article[] = [
     body: [
       {
         type: "p",
+        text: "For most UK shops under £5M in revenue without their own developers, Shopify with a well-built theme is a better choice than a headless build. Headless starts to pay back when the buying experience is unusual, such as a product configurator, when the catalogue runs past 10,000 products, or when one set of product data has to feed the website, shops and wholesale.",
+      },
+      {
+        type: "p",
         text: "The Shopify-vs-headless debate has become reflexive. Somebody gets a Shopify quote, sees someone else's headless case study, and suddenly everyone's arguing ideology instead of trade-offs.",
       },
       {
@@ -1260,6 +1284,10 @@ export const articles: Article[] = [
       },
       {
         type: "p",
+        text: "Our [Shopify page](/services/websites/shopify) covers the theme builds, rebuilds and migrations we do.",
+      },
+      {
+        type: "p",
         text: "The worst outcome isn't picking the 'wrong' platform. It's picking either before you've sat with the questions for an afternoon. An hour of honest discovery saves weeks of rework.",
       },
     ],
@@ -1277,6 +1305,10 @@ export const articles: Article[] = [
     heroImage: "/articles/five-ai-integrations.jpg",
     relatedService: "automation-ai",
     body: [
+      {
+        type: "p",
+        text: "The AI integrations that paid back quickly for our clients all had a person checking the output. They were product recommendations, support emails sorted and drafted for a person to send, creative first drafts, search across a team's documents, and a monthly report on blog posts losing rank. Chatbots answering product questions, and posting or replying with no one checking, did not pay back.",
+      },
       {
         type: "p",
         text: "Every agency is shipping AI features now. Most are theatre. A chatbot nobody uses, an AI-generated blog post that reads like vanilla ChatGPT output, a vanity badge on the homepage. We've built those too. Nobody should pretend otherwise.",
@@ -1346,6 +1378,10 @@ export const articles: Article[] = [
       },
       {
         type: "p",
+        text: "Our [automation and AI page](/services/automation-ai) has more on how we take on this kind of work.",
+      },
+      {
+        type: "p",
         text: "If you're evaluating AI for your business, pick one with a clear ROI attribution path and a human review gate. You'll ship it in a month. You'll know if it's paying back by week six. That's worth more than a dozen 'AI-first' press releases.",
       },
     ],
@@ -1363,6 +1399,10 @@ export const articles: Article[] = [
     heroImage: "/articles/cms-complexity.jpg",
     relatedService: "websites",
     body: [
+      {
+        type: "p",
+        text: "Most of the content systems we're asked to rebuild have too many options rather than too few. Ask your team which eight things they edit every week, build those as simple blocks and leave everything else for a developer. Editors can then publish a post without any training.",
+      },
       {
         type: "p",
         text: "Most CMS rebuilds we're asked to do aren't about features. They're about complexity. Somebody built a site five years ago with every possible future need baked in, and now nobody can update the homepage without opening a ticket.",
@@ -1433,6 +1473,10 @@ export const articles: Article[] = [
       {
         type: "p",
         text: "We've rebuilt enough of these to see the pattern. The next agency comes in and adds more flexibility. The new editor loves it for six weeks. Then they stop using it. Then in two years, somebody asks us to 'tidy it up.'",
+      },
+      {
+        type: "p",
+        text: "Our [WordPress page](/services/websites/wordpress) covers how we build sites a team can edit themselves.",
       },
       {
         type: "p",
