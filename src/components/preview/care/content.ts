@@ -343,7 +343,7 @@ export const careFaqs: Faq[] = [
   },
   {
     q: "What happens if my site goes down?",
-    a: "Uptime monitoring runs 24 hours a day, 7 days a week on every plan, so we're alerted as soon as the site stops responding. We start fixing during working hours, Monday to Friday, 9 to 5.30, whichever plan you're on. On a WordPress plan the hosting is ours (shared hosting on Essential and Growth, a dedicated server on Priority), so a hosting problem is ours to sort out. For a Shopify store, or a site hosted somewhere else, we'll work with the host to get the site back up.",
+    a: "Uptime monitoring runs 24 hours a day, 7 days a week on every plan, so we're alerted as soon as the site stops responding. We start fixing during working hours (Monday to Thursday 9 to 4.30, Friday 9 to 3.30), whichever plan you're on. On a WordPress plan the hosting is ours (shared hosting on Essential and Growth, a dedicated server on Priority), so a hosting problem is ours to sort out. For a Shopify store, or a site hosted somewhere else, we'll work with the host to get the site back up.",
   },
   {
     q: "Is hosting included?",

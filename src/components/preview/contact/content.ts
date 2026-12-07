@@ -61,7 +61,7 @@ export const directLines = [
     label: "Phone",
     value: PHONE,
     href: PHONE_HREF,
-    meta: "Monday to Friday, 9 to 5.30",
+    meta: "Monday to Thursday 9 to 4.30, Friday 9 to 3.30",
     action: "Call us",
     external: false,
   },

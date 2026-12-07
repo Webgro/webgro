@@ -96,13 +96,20 @@ export function organisationLd() {
     founder: MICHAEL,
     numberOfEmployees: { "@type": "QuantitativeValue", value: 4 },
     knowsAbout: ["Shopify", "WordPress", "eCommerce", "SEO", "GEO and AIEO", "AI automation", "Bespoke software"],
-    // Monday to Friday, 9:00 to 16:30, closed at weekends (Michael, 16 Nov 2026).
+    // Monday to Thursday 9:00 to 16:30, Friday 9:00 to 15:30, closed at
+    // weekends. Matches the Google Business Profile (Michael, 7 Dec 2026).
     openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday"],
         opens: "09:00",
         closes: "16:30",
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        dayOfWeek: ["Friday"],
+        opens: "09:00",
+        closes: "15:30",
       },
     ],
     sameAs: [

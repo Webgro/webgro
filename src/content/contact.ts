@@ -42,7 +42,7 @@ export const contact = {
       label: "Phone",
       value: "+44 (0) 1344 231 119",
       href: "tel:+441344231119",
-      meta: "Mon to Fri, 9 to 5.30",
+      meta: "Mon to Thu 9 to 4.30, Fri 9 to 3.30",
       accent: "violet",
     },
     {
