@@ -1178,6 +1178,10 @@ export const articles: Article[] = [
           "Measure branded search every month. It's the cleanest signal that your SEO is actually paying off.",
         ],
       },
+      {
+        type: "p",
+        text: "Our [SEO page](/services/seo) covers how an engagement runs and what it includes.",
+      },
       { type: "h2", text: "Don't panic, plan" },
       {
         type: "p",
