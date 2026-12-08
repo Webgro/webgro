@@ -281,6 +281,11 @@ export const CASE_META: Record<string, Meta> = {
 };
 
 export const ARTICLE_META: Record<string, Meta> = {
+  "shopify-plus-pricing": {
+    title: "Shopify Plus Pricing and When It's Worth It | Webgro",
+    description:
+      "Shopify Plus costs from £1,800 a month at the time of writing. How it compares with Advanced, what the extra fee buys, and when it's worth it for a UK brand.",
+  },
   "how-to-choose-a-shopify-agency": {
     title: "How to Choose a Shopify Agency in the UK | Webgro",
     description:

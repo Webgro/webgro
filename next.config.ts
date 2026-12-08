@@ -130,6 +130,7 @@ const legacyRedirects = async () => {
     // Old posts whose topic has a new article.
     r("/how-much-should-i-expect-to-pay-for-a-website-design", "/the-gro/how-much-does-a-website-cost-uk"),
     r("/wordpress-vs-shopify-which-platform-is-right-for-your-business", "/the-gro/woocommerce-or-shopify"),
+    r("/is-shopify-plus-worth-it", "/the-gro/shopify-plus-pricing"),
     r("/broadbridge-design-is-now-webgro", "/about"),
     r("/webgro-nominated-for-best-gardening-website-design-award-by-designrush", "/about"),
     r(
@@ -174,7 +175,6 @@ const legacyRedirects = async () => {
     "/why-seo-is-important-for-local-businesses",
     "/how-a-website-redesign-can-boost-your-conversion-rates",
     "/5-common-web-design-mistakes-that-could-be-hurting-your-business",
-    "/is-shopify-plus-worth-it",
     "/the-ultimate-guide-to-optimising-your-shopify-store-for-seo",
     "/why-content-is-king-the-role-of-blogging-in-boosting-seo",
     "/how-to-choose-the-best-e-commerce-platform-for-your-business",
