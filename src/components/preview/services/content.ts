@@ -269,6 +269,7 @@ const websites: PvService = {
     {
       q: "Is Shopify Plus worth it over standard Shopify?",
       a: "For most brands turning over less than £2m, no. Standard Shopify is faster to build, cheaper to run and covers most of what you'll need. Plus is worth it once you need B2B, several regions, Launchpad or significant checkout customisation.",
+      link: { href: "/the-gro/shopify-plus-pricing", label: "Read our guide: Shopify Plus pricing, and when it's worth it" },
     },
     {
       q: "Can you work with an existing design or brand?",
@@ -1453,6 +1454,7 @@ const shopifySites: PvService = {
     {
       q: "Do we need Shopify Plus?",
       a: "For most brands turning over less than £2m, no. Plus is worth it once you need B2B, several regions, Launchpad or significant checkout customisation.",
+      link: { href: "/the-gro/shopify-plus-pricing", label: "Read our guide: Shopify Plus pricing, and when it's worth it" },
     },
     {
       q: "Do you use a bought theme?",
