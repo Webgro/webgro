@@ -348,6 +348,10 @@
   line-height: 1.25; letter-spacing: -0.02em; color: var(--pv-ink); text-wrap: balance;
 }
 
+.pv .pv-jrnl-figure { margin: 2.2em 0; }
+.pv .pv-jrnl-figure img { display: block; width: 100%; height: auto; }
+.pv .pv-jrnl-figure figcaption { margin-top: 0.7em; font-size: 0.95rem; line-height: 1.5; color: var(--pv-muted); }
+
 .pv-jrnl-end {
   display: grid; gap: 14px; padding-top: clamp(26px, 5vh, 44px); border-top: 1px solid var(--pv-rule);
   font-size: 1rem; line-height: 1.6; color: var(--pv-muted);

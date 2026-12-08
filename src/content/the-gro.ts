@@ -7,7 +7,8 @@ export type ArticleBlock =
   | { type: "ul"; items: string[] }
   | { type: "ol"; items: string[] }
   | { type: "quote"; text: string }
-  | { type: "callout"; text: string; accent?: Accent };
+  | { type: "callout"; text: string; accent?: Accent }
+  | { type: "figure"; src: string; alt: string; width: number; height: number; caption?: string };
 
 export type Article = {
   slug: string;
@@ -31,6 +32,67 @@ export type Article = {
 };
 
 export const articles: Article[] = [
+  {
+    slug: "nano-banana-3-product-photos",
+    category: "AI",
+    title: "Nano Banana 3 tested on real product photos",
+    excerpt:
+      "We put three BerryMae product shots through Google's new image model on launch day and compared it with Nano Banana Pro. It kept logos and lettering better than anything we've used, though the layer tools need work.",
+    date: "Dec 2026",
+    readTime: "7 min read",
+    accent: "violet",
+    author: "Michael Broadbridge",
+    heroImage: "/articles/nano-banana-3-product-photos.jpg",
+    relatedService: "automation-ai",
+    body: [
+      { type: "p", text: "Google released Nano Banana 3 on 8 December 2026. It's in the Gemini app, Google AI Studio, Adobe and Figma, and the feature Google is leading with is splitting a picture into layers you can edit one at a time. The launch posts cover what's new. We wanted to know something narrower, which is whether it keeps a product accurate, because a lifestyle photo is no use to a shop if the logo comes out wrong." },
+      { type: "p", text: "We tested it through the Gemini API on launch day with three products from [BerryMae](/work/berrymae), a phone case brand whose shop we built: a phone case with a repeating BM monogram and a BERRYMAE label, a burgundy tumbler with a small wordmark near the base, and a washed grey cap with BERRYMAE embroidered in an arch. All three started as plain white-background product shots. Where it helped, we ran the same prompt through Nano Banana Pro, Google's previous top image model." },
+      { type: "callout", accent: "violet", text: "Nano Banana 3 put all three products into new scenes without changing a letter of the branding, in both of our runs. Four of Nano Banana Pro's six images had something wrong with the product. A masked background swap left the product exactly as it was. The layer tools worked but lost the product's shadow, and a plain prompt did a cleaner colour change than editing a layer did." },
+      { type: "h2", text: "Putting a product into a scene" },
+      { type: "p", text: "Every image got the same prompt: put this exact product on a light oak cafe table by a window, shot on an iPhone, and don't change its shape, colour, text or logo. We ran it twice for each product on each model and checked every image at full size." },
+      { type: "figure", src: "/articles/nano-banana-3/tumbler-scene.jpg", width: 1824, height: 750, alt: "A burgundy BerryMae tumbler on white, then the same tumbler on a cafe table made by Nano Banana 3, then a version by Nano Banana Pro with two tumblers and no wordmark", caption: "The white-background shot, then Nano Banana 3, then Nano Banana Pro. Pro dropped the wordmark and added a second tumbler." },
+      { type: "p", text: "Nano Banana 3 got the details right on all six. The embroidery on the cap stayed an arch with the heart under it, the BM pattern on the case kept its rows, and the tumbler's wordmark stayed the same size in the same place. The camera layout on the case matched the real one in both runs." },
+      { type: "p", text: "Nano Banana Pro was less reliable with the same prompt. In the first run it lost the tumbler's wordmark and put a second tumbler next to it. In the second run it mirrored the phone case, so the cameras ended up on the wrong side. Both of its caps came out a much darker grey, close to black, which matters if you sell the same cap in several colours and customers are choosing between them." },
+      { type: "figure", src: "/articles/nano-banana-3/case-scene.jpg", width: 1824, height: 750, alt: "A burgundy BM monogram phone case on white, then on a cafe table by Nano Banana 3, then by Nano Banana Pro with the camera module on the wrong side", caption: "Nano Banana 3 kept the cameras top left. Pro mirrored the case." },
+      { type: "figure", src: "/articles/nano-banana-3/cap-scene.jpg", width: 1824, height: 750, alt: "A grey BerryMae cap on white, then on a cafe table by Nano Banana 3, then a darker version of the cap by Nano Banana Pro", caption: "Both models kept the lettering on the cap. Pro made the grey much darker." },
+      { type: "p", text: "Neither model is going to give you a brand's look from a one-line prompt. Every table we got had a coffee cup, a newspaper or a plate of crumbs on it, and they read like stock photos of a cafe. To get pictures that suit a particular shop you'd need longer prompts with the props, light and places the brand already uses." },
+      { type: "h2", text: "Swapping the background with a mask" },
+      { type: "p", text: "Nano Banana 3 can take a black and white mask alongside the photo and only edit the white part. We made a mask that covered everything except the product and asked for the same cafe table. When we compared the product pixels before and after, they matched apart from the tiny differences you get from saving a file twice." },
+      { type: "p", text: "The catch is that the product keeps its studio lighting. The tumbler is still lit straight on with no window light falling on it, and the shadow under it is faint, so it looks placed on the table rather than photographed there. That's fine for a run of listing images on a plain coloured background, but for a lifestyle shot the unmasked version further up looks more like a real photo." },
+      { type: "figure", src: "/articles/nano-banana-3/tumbler-mask.jpg", width: 1812, height: 900, alt: "The tumbler on white beside a masked edit where the tumbler is unchanged and a cafe has been added around it", caption: "With a mask, the tumbler is the original pixel for pixel. Only the room is new." },
+      { type: "h2", text: "Splitting a photo into layers" },
+      { type: "p", text: "Over the API you ask for between three and six layers and get back separate PNG files, with the background first and the gaps filled in, then each object on a transparent background. We asked for four layers from the tumbler photo and had them in about two minutes, against 15 to 20 seconds for a normal edit." },
+      { type: "p", text: "The filled-in background was the impressive part, with no trace of where the tumbler had stood. The problems showed when we put the layers back together. The tumbler's shadow had gone with it, so it floated a few millimetres above the table, and the layers came back in an order that put the notebook in front of the tumbler when it should sit behind. Both are quick to fix in Photoshop or Figma, which is where Google expects most people to use layers, but you do have to fix them." },
+      { type: "figure", src: "/articles/nano-banana-3/tumbler-layers.jpg", width: 1824, height: 750, alt: "The cafe photo of the tumbler, the background layer with the tumbler removed and the gap filled, and the tumbler on its own as a separate layer", caption: "The original, the background layer and the tumbler layer." },
+      { type: "h2", text: "Changing a colour" },
+      { type: "p", text: "We gave Nano Banana 3 the tumbler layer and asked for blush pink (#E8B4B8), keeping the wordmark. It recoloured it well, with the lettering intact, but back in the photo it had the same floating problem." },
+      { type: "p", text: "Then we tried the original flat photo with a one-line prompt to make the tumbler pink and leave everything else alone. That came out better. The shadow and the wordmark both stayed put, and the rest of the photo barely changed, by less than 1% per pixel on average. Nano Banana Pro managed the same edit but moved more of the picture around the tumbler. For a quick colour variant we'd skip the layers." },
+      { type: "figure", src: "/articles/nano-banana-3/tumbler-colour.jpg", width: 1824, height: 750, alt: "The burgundy tumbler, a pink version made by recolouring its layer, and a pink version made with a plain prompt on the flat photo", caption: "The original, the recoloured layer put back in, and the plain prompt edit. The layer version lost its shadow." },
+      { type: "h2", text: "SynthID and Content Credentials" },
+      { type: "p", text: "Google says every image Nano Banana 3 makes or edits carries its SynthID watermark, which you can't see, and C2PA Content Credentials, which record that the image came from Google's AI. The files we downloaded had the Content Credentials data in them. Google also says anyone can check an image in the Gemini app, Google Search or Chrome, or with its [SynthID Detector](https://synthid.com/)." },
+      { type: "p", text: "For a shop, that means a generated lifestyle photo can be identified as AI by a customer, a marketplace or Google. We don't see that as a problem for extra scene images, as long as the product in them is right. We'd still keep the main product photo a real photo of the real item, because that's the one customers compare with what arrives. Content Credentials are stored as metadata, which some tools remove when they resize or re-save a file, but SynthID is part of the image itself." },
+      { type: "h2", text: "What it costs" },
+      { type: "p", text: "Google's [Gemini API pricing page](https://aistudio.google.com/docs/pricing) lists Nano Banana 3 at these prices per image, in US dollars, when we checked on 8 December 2026:" },
+      { type: "ul", items: [
+        "1K image: $0.0336",
+        "2K image: $0.0504",
+        "4K image: $0.113",
+        "8K image: $0.3402",
+      ] },
+      { type: "p", text: "The Batch API halves those if you can wait for the results. Nano Banana Pro is listed at $0.134 for a 1K or 2K image, so the new model costs less per image too. There's no free tier for Nano Banana 3 on the API. You also pay for the model's thinking, and with that added our 2K images came to about 6 cents each. Every test in this article cost about $2 in total." },
+      { type: "h2", text: "Where it went wrong" },
+      { type: "ul", items: [
+        "Splitting the photo into layers lost the product's shadow.",
+        "The layers came back in the wrong order.",
+        "Masked products keep their studio lighting and can look pasted in.",
+        "Scenes look like stock photos unless the prompt is detailed.",
+        "A layer split takes a couple of minutes, which adds up across a catalogue.",
+      ] },
+      { type: "h2", text: "Our verdict" },
+      { type: "p", text: "For putting a product into a scene, Nano Banana 3 is the first model we've used that leaves logos and lettering alone often enough to be worth building into a shop's workflow. We'd still check every image at full size before it goes on a product page, because one wrong letter on a branded product is worse than having no lifestyle photo at all. If the product has to be pixel-exact, use the mask. For colour variants a plain prompt did better than the layers, which are aimed at designers working in Adobe or Figma and need tidying by hand when they come from the API." },
+      { type: "p", text: "With a big catalogue, most of the work is in the prompts and in checking every image before it reaches the shop, more than in the model. Image pipelines that turn product shots into consistent lifestyle and listing images are one of the tools we build as part of our [automation and AI](/services/automation-ai) work. If your shop runs on Shopify, [our Shopify page](/services/websites/shopify) covers the shop side. You can see the other tools we've built on the [automation and AI](/services/automation-ai) page, or [get in touch](/contact) and tell us how many products you've got." },
+    ],
+  },
   {
     slug: "shopify-plus-pricing",
     category: "Websites",

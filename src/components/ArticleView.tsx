@@ -179,6 +179,13 @@ function BlockRenderer({ block }: { block: ArticleBlock }) {
         </div>
       );
     }
+    case "figure":
+      return (
+        <figure className="my-10">
+          <img src={block.src} alt={block.alt} width={block.width} height={block.height} loading="lazy" decoding="async" className="h-auto w-full" />
+          {block.caption && <figcaption className="mt-3 text-sm text-white/50">{block.caption}</figcaption>}
+        </figure>
+      );
   }
 }
 

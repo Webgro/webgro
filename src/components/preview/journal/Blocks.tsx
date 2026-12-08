@@ -104,6 +104,13 @@ export function Blocks({ blocks }: { blocks: ArticleBlock[] }) {
                 <p><Words text={tidy(block.text)} /></p>
               </aside>
             );
+          case "figure":
+            return (
+              <figure className="pv-jrnl-figure" key={i}>
+                <img src={block.src} alt={block.alt} width={block.width} height={block.height} loading="lazy" decoding="async" />
+                {block.caption && <figcaption>{tidy(block.caption)}</figcaption>}
+              </figure>
+            );
         }
       })}
     </>

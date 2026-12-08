@@ -128,6 +128,8 @@ function blockToHtml(block: ArticleBlock): string {
       // RSS reader can display; the on-site styling can't be carried
       // through.
       return `<aside style="border-left:3px solid #2D8DFF;padding:0 0 0 1em;font-style:italic;"><p>${inlineEscape(block.text)}</p></aside>`;
+    case "figure":
+      return `<figure><img src="https://webgro.co.uk${block.src}" alt="${inlineEscape(block.alt).replace(/"/g, "&quot;")}" width="${block.width}" height="${block.height}" />${block.caption ? `<figcaption>${inlineEscape(block.caption)}</figcaption>` : ""}</figure>`;
   }
 }
 
