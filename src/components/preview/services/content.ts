@@ -1193,7 +1193,7 @@ const shopifyApps: PvService = {
   hero: {
     title: ["Custom Shopify", "apps, built for", "one store"],
     brush: "one store",
-    intro: "A custom Shopify app is software built for one store, to do something Shopify and the apps in its App Store can't. We offer custom Shopify app development for loyalty schemes, syncing products and stock between stores, tools on the product page and other jobs that are specific to one business.",
+    intro: "Webgro is a four-person studio in Bracknell, Berkshire, and we do custom Shopify app development for stores in the UK and Ireland. Fun Cases' loyalty scheme, Case Club, runs on an app we built to replace Smile.io. ValuePet have one that keeps stock in sync between their two Shopify stores.",
   },
   forYou: {
     heading: "When a store needs its own app",
@@ -1288,7 +1288,7 @@ const wordpressPlugins: PvService = {
   hero: {
     title: ["Custom WordPress", "plugins, built for", "one site"],
     brush: "one site",
-    intro: "A custom WordPress plugin adds a feature to one site that WordPress and off-the-shelf plugins can't provide. We offer custom WordPress plugin development for product catalogues, configurators, forms that connect to other systems and other jobs that are specific to one business.",
+    intro: "Webgro offers custom WordPress plugin development for UK businesses from our studio in Bracknell, Berkshire. Architectural FX, a lighting distributor in Wokingham, publish their catalogue from a Google Sheet through a plugin we wrote, and it took the place of WooCommerce and two other plugins. We also write plugins for forms that need to connect to other systems.",
   },
   forYou: {
     heading: "When a site needs its own plugin",
