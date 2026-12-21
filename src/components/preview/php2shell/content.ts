@@ -20,7 +20,7 @@ export const fixedReleases = [
   { branch: "PHP 8.5", fixed: "8.5.12", note: "Update available" },
   { branch: "PHP 8.4", fixed: "8.4.27", note: "Update available" },
   { branch: "PHP 8.3", fixed: "8.3.36", note: "Update available" },
-  { branch: "PHP 8.2", fixed: "8.2.35", note: "Update available. Support ends on 31 December 2026." },
+  { branch: "PHP 8.2", fixed: "8.2.35", note: "Update available, but support ended on 31 December 2026. Move to PHP 8.4 or 8.5." },
   { branch: "PHP 8.1 and older", fixed: "No release", note: "Move to PHP 8.4 or 8.5, or get your host to confirm they've patched it." },
 ];
 
