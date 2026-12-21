@@ -615,12 +615,12 @@ const seo: PvService = {
     { label: "Usually costs", value: "From £750 a month. One-off audits from £1,000." },
     { label: "Usually takes", value: "6 to 12 months to pay back, and longer for very competitive terms." },
   ],
-  recent: "Fun Cases rank first on Google UK for 'phone cases'. Gieves & Hawkes do the same for 'luxury suit'.",
+  recent: "Gieves & Hawkes rank first on Google UK for 'luxury suit'. Fun Cases have reached first for 'phone cases'.",
   visual: "seo",
   hero: {
     title: ["SEO for", "Google and", "AI search"],
     brush: "AI search",
-    intro: "We're a web studio in Bracknell, Berkshire, doing SEO and GEO for online shops and service businesses: ranking on Google and being named in ChatGPT, Gemini and Perplexity answers. Fun Cases rank first on Google UK for 'phone cases' and Gieves & Hawkes for 'luxury suit'. We fix the technical basics, then write content that answers what your customers search for.",
+    intro: "We're a web studio in Bracknell, Berkshire, doing SEO and GEO for online shops and service businesses: ranking on Google and being named in ChatGPT, Gemini and Perplexity answers. Gieves & Hawkes rank first on Google UK for 'luxury suit', and Fun Cases have reached first for 'phone cases'. We fix the technical basics, then write content that answers what your customers search for.",
   },
   forYou: {
     heading: "Businesses that want more search traffic",
@@ -660,8 +660,8 @@ const seo: PvService = {
     heading: "SEO results",
     intro: "These rankings came from technical and content work over 12 to 24 months.",
     figures: [
-      { value: "#1", label: "Fun Cases on Google UK for 'phone cases', a term with more than 25,000 UK searches a month.", draw: { kind: "rank", query: "phone cases", client: "Fun Cases" } },
-      { value: "#1", label: "Gieves & Hawkes on Google UK for 'luxury suit', with more than 16,000 searches a month.", draw: { kind: "rank", query: "luxury suit", client: "Gieves & Hawkes" } },
+      { value: "#1", label: "reached by Fun Cases on Google UK for 'phone cases', a term with more than 25,000 UK searches a month.", draw: { kind: "rank", query: "phone cases", client: "Fun Cases" } },
+      { value: "#1", label: "Gieves & Hawkes on Google UK for 'luxury suit'.", draw: { kind: "rank", query: "luxury suit", client: "Gieves & Hawkes" } },
       { value: "+46%", label: "more clicks from search for Gieves & Hawkes over six months.", draw: { kind: "line", ratio: 1.46, from: "Clicks, month one", to: "Six months on" } },
     ],
     cases: ["fun-cases", "gieves-and-hawkes", "anyprint", "sublishop", "twisted-tailor"],
@@ -669,7 +669,7 @@ const seo: PvService = {
   faqs: [
     {
       q: "What rankings are realistic?",
-      a: "It depends on the category and your starting point. Two examples: Fun Cases rank first on Google UK for 'phone cases', a high-intent eCommerce term with over 25,000 UK searches a month. Gieves & Hawkes rank first on Google UK for 'luxury suit', a competitive fashion term with over 16,000 monthly searches, reached from a standing start after the Frasers takeover. The top result on Google typically gets a click-through rate of around 30%, which on those two terms means thousands of high-intent visits a month. Both came from technical and content work over 12 to 24 months.",
+      a: "It depends on the category and your starting point. Two examples: Gieves & Hawkes rank first on Google UK for 'luxury suit', reached from a standing start after the Frasers takeover. Fun Cases have reached first for 'phone cases', a term with over 25,000 UK searches a month where positions change from week to week. Both came from technical and content work over 12 to 24 months.",
     },
     {
       q: "How long until SEO pays back?",

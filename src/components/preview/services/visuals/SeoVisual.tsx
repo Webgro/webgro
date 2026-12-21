@@ -5,8 +5,8 @@ import { BrushBand } from "../BrushBand";
 import { useSceneOnly } from "./useSceneOnly";
 
 const boards = [
-  { query: "phone cases", client: "Fun Cases", note: "First on Google UK, for a term with more than 25,000 UK searches a month." },
-  { query: "luxury suit", client: "Gieves & Hawkes", note: "First on Google UK, for a term with more than 16,000 searches a month." },
+  { query: "phone cases", client: "Fun Cases", note: "Has reached first on Google UK, for a term with more than 25,000 UK searches a month." },
+  { query: "luxury suit", client: "Gieves & Hawkes", note: "First on Google UK." },
 ];
 const OTHERS = 5;
 
