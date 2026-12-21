@@ -662,7 +662,7 @@ const seo: PvService = {
     intro: "Clicks are from Google Search Console, all countries. The speed score is Google Lighthouse.",
     figures: [
       { value: "267,000", label: "clicks from Google for Fun Cases in the year to November 2026.", draw: { kind: "months", count: 12, values: [27828, 24717, 15346, 17738, 17105, 17257, 17317, 20729, 28764, 26411, 25500, 28627] } },
-      { value: "+29%", label: "more clicks from Google for Sublishop in September to November 2026 than in the same months of 2025.", draw: { kind: "line", ratio: 1.29, from: "Autumn 2025", to: "Autumn 2026" } },
+      { value: "+29%", label: "more clicks from Google for Sublishop in September to November 2026 than in the same months of 2025.", draw: { kind: "bars", bars: [{ label: "2025", value: 4453 }, { label: "2026", value: 5788, accent: true }] } },
       { value: "85", label: "Gieves & Hawkes mobile speed score out of 100, up from 64 before we rebuilt their store.", draw: { kind: "ring", value: 85, from: 64, note: "64 before" } },
     ],
     cases: ["fun-cases", "gieves-and-hawkes", "anyprint", "sublishop", "twisted-tailor"],
