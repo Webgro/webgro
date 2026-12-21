@@ -216,10 +216,10 @@ export const caseStudies: CaseStudy[] = [
       {
         type: "section",
         eyebrow: "SEO",
-        heading: "Ranked #1 for 'Phone Cases'",
+        heading: "First for 'funny phone cases' in July 2026",
         body: [
           "We built SEO into the rebuild from the start: content architecture, internal linking, technical foundations, and a content programme tied to the merchandising calendar.",
-          "Fun Cases have since reached #1 on Google UK for 'Phone Cases', one of the most competitive category terms in the market.",
+          "Clicks from Google were up 74% in September to November 2026 compared with the same months in 2025. The July position is on Google UK.",
         ],
       },
       {
@@ -561,13 +561,13 @@ export const caseStudies: CaseStudy[] = [
         num: "02",
         label: "Marketing & SEO",
         description:
-          "Technical SEO and a content programme that took the brand to #1 on Google UK for 'luxury suit'. Organic traffic has grown month on month.",
+          "Technical SEO and a content programme. Gieves were first on Google UK for 'luxury suits' in September 2026.",
       },
       {
         type: "section",
         eyebrow: "SEO",
-        heading: "#1 on Google UK for 'luxury suit'",
-        body: "We worked on content, site structure, links and technical SEO so the site is easy for both Google and LLMs to read. Within months, Gieves ranked #1 in the UK for 'luxury suit', and organic traffic has kept growing since.",
+        heading: "SEO for Google and AI search",
+        body: "We worked on content, site structure, links and technical SEO so the site is easy for both Google and LLMs to read.",
         phone: {
           src: "/work/gieves-and-hawkes/mobile-2.jpg",
           alt: "Gieves & Hawkes product view on mobile",
@@ -577,20 +577,14 @@ export const caseStudies: CaseStudy[] = [
         type: "statGroup",
         items: [
           {
-            eyebrow: "Peak ranking · Google UK",
+            eyebrow: "Google UK, September 2026",
             value: "#1",
-            label: "for 'luxury suit'",
-            footnote: "One of the most competitive terms in fashion search.",
+            label: "for 'luxury suits'",
           },
           {
-            eyebrow: "Organic clicks · first 6 months",
-            value: "+46%",
-            label: "growth",
-          },
-          {
-            eyebrow: "Organic impressions",
-            value: "2.3M",
-            label: "per month",
+            eyebrow: "Google UK, September 2026",
+            value: "#1",
+            label: "for 'luxury suits for men'",
           },
         ],
       },

@@ -438,24 +438,24 @@ export const services: Service[] = [
         {
           eyebrow: "Google UK · Fun Cases",
           value: "#1",
-          label: "for 'Phone Cases'",
+          label: "for 'funny phone cases', July 2026",
         },
         {
           eyebrow: "Google UK · Gieves & Hawkes",
           value: "#1",
-          label: "for 'Luxury Suit'",
+          label: "for 'luxury suits', September 2026",
         },
         {
-          eyebrow: "Gieves · 6-month organic growth",
-          value: "+46%",
-          label: "clicks from search",
+          eyebrow: "Fun Cases",
+          value: "+74%",
+          label: "clicks from Google, autumn 2026 against autumn 2025",
         },
       ],
     },
     faqs: [
       {
         q: "What kind of rankings are realistic?",
-        a: "Depends on the category and starting point, but here are two we've delivered. Fun Cases at #1 on Google UK for 'Phone Cases', one of the highest-intent eCommerce terms in the space, with over 25,000 UK searches a month. Gieves & Hawkes at #1 on Google UK for 'Luxury Suit', a competitive fashion term with over 16,000 monthly searches, ranked from a standing start after their Frasers takeover. Position one on Google typically earns around a 30% click-through rate, so on those two terms alone that's thousands of high-intent visits a month. Those aren't anomalies, they're what deliberate technical and content work compounds into over 12 to 24 months.",
+        a: "It depends on the category and your starting point. Gieves & Hawkes were first on Google UK for 'luxury suits' in September 2026, and Fun Cases were first for 'funny phone cases' that July. Positions move from week to week, and broad terms with big retailers on them take longer.",
       },
       {
         q: "How long until SEO pays back?",

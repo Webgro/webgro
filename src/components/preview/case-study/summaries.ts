@@ -50,7 +50,7 @@ export const summaries: Record<string, Summary> = {
   "gieves-and-hawkes": {
     ask: "The first store we built for them, launched in 2024, had come to rely on twelve apps. Each one added a monthly fee and a render-blocking script, and could break when someone else updated it.",
     did: "We rebuilt the theme from scratch in two months and moved eight of those apps into the theme code. The in-house team can edit every section without a developer.",
-    changed: "Mobile Lighthouse went from 64 to 85 and the app bill dropped by £300 a month. Gieves also reached number one on Google UK for 'luxury suit'.",
+    changed: "Mobile Lighthouse went from 64 to 85 and the app bill dropped by £300 a month. Gieves were also first on Google UK for 'luxury suits' in September 2026.",
   },
   anyprint: {
     ask: "ANYPRINT's WordPress site was slow. It had a heavy theme, too many plugins and an admin panel nobody enjoyed using.",
