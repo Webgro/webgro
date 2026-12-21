@@ -216,10 +216,10 @@ export const caseStudies: CaseStudy[] = [
       {
         type: "section",
         eyebrow: "SEO",
-        heading: "First for 'funny phone cases' in July 2026",
+        heading: "First on Google UK for 'funny phone cases' in July 2026",
         body: [
           "We built SEO into the rebuild from the start: content architecture, internal linking, technical foundations, and a content programme tied to the merchandising calendar.",
-          "Clicks from Google were up 74% in September to November 2026 compared with the same months in 2025. The July position is on Google UK.",
+          "Clicks from Google were up 74% in September to November 2026 compared with the same months in 2025.",
         ],
       },
       {
