@@ -283,7 +283,8 @@
 .pv-svc-f-linechart svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .pv-svc-f-area { fill: rgba(45, 141, 255, 0.16); }
 .pv-svc-f-grid { fill: none; stroke: color-mix(in srgb, var(--pv-fg) 26%, transparent); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.pv-svc-f-line { fill: none; stroke: var(--pv-blue); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1; vector-effect: non-scaling-stroke; }
+/* The dash is measured on the unstretched drawing, and the chart stretches it up to 1.6 times (200 to 320px), so 1.7 always reaches the end dot. */
+.pv-svc-f-line { fill: none; stroke: var(--pv-blue); stroke-width: 3; stroke-linecap: round; stroke-dasharray: 1.7; vector-effect: non-scaling-stroke; }
 .pv-svc-f-dot { position: absolute; width: 11px; height: 11px; margin: -5.5px 0 0 -5.5px; border-radius: 50%; background: var(--pv-blue); box-shadow: 0 0 0 2.5px var(--pv-bg); }
 .pv-svc-f-line-labels { position: absolute; left: 0; right: 0; top: calc(100% + 6px); display: flex; justify-content: space-between; gap: 10px; font: 500 0.8rem var(--pv-display); color: var(--pv-muted); }
 .pv-svc-f-line-labels em { font-style: normal; }

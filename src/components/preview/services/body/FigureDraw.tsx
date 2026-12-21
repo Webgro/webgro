@@ -36,7 +36,7 @@ export function FigureDraw({ draw }: { draw?: FigureDrawing }) {
           .fromTo(q(".pv-svc-f-rank .is-us b"), { scaleX: 0 }, { scaleX: 1, duration: 0.5 }, 1.1);
         break;
       case "line":
-        tl.fromTo(q(".pv-svc-f-line"), { strokeDashoffset: 1 }, { strokeDashoffset: 0, duration: 1.5, ease: "power1.inOut" }, 0.1)
+        tl.fromTo(q(".pv-svc-f-line"), { strokeDashoffset: 1.7 }, { strokeDashoffset: 0, duration: 1.5, ease: "power1.inOut" }, 0.1)
           .fromTo(q(".pv-svc-f-area"), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.8 }, 0.8)
           .fromTo(q(".pv-svc-f-dot"), { scale: 0, transformOrigin: "50% 50%" }, { scale: 1, duration: 0.4, stagger: 1.2, ease: "back.out(2.4)" }, 0.1)
           .fromTo(q(".pv-svc-f-line-labels em"), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.4, stagger: 1 }, 0.3);
