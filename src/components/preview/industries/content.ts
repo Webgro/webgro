@@ -117,7 +117,7 @@ export const industries: Industry[] = [
         results: [
           { value: "85", label: "mobile Lighthouse score, up from 64" },
           { value: "£300", label: "a month saved on app fees" },
-          { value: "#1", label: "on Google UK for 'luxury suits' in September 2026" },
+          { value: "167,000", label: "clicks from Google in the year to November 2026" },
         ],
       },
       {
@@ -138,7 +138,7 @@ export const industries: Industry[] = [
     ],
     services: [
       { name: "Websites", price: "Shopify rebuilds usually £5k to £25k", body: "Custom Shopify themes with sizing, bundles and booking built in.", path: "/services/websites" },
-      { name: "SEO", price: "From £750 a month", body: "Technical SEO and content. Gieves & Hawkes were first on Google UK for 'luxury suits' in September 2026.", path: "/services/seo" },
+      { name: "SEO", price: "From £750 a month", body: "Technical SEO and content. Gieves & Hawkes had 167,000 clicks from Google in the year to November 2026.", path: "/services/seo" },
       { name: "Email marketing", price: "From £800 a month, plus setup", body: "Klaviyo flows and campaigns. Gieves & Hawkes' wishlists sync straight to Klaviyo.", path: "/services/marketing/email-marketing" },
       { name: "Automation and AI", price: "Priced per project", body: "AI support agents, like the one that halved Twisted Tailor's customer service hours.", path: "/services/automation-ai" },
       { name: "Consultancy", price: "£400 a day", body: "Working alongside your in-house team, as we do at Gieves & Hawkes.", path: "/services/consultancy" },

@@ -30,7 +30,8 @@ export type FigureDrawing =
   | { kind: "ring"; value: number; from: number; note: string }
   | { kind: "share"; value: number; note: string }
   | { kind: "bars"; bars: Array<{ label: string; value: number; accent?: boolean }> }
-  | { kind: "months"; count: number; note: string }
+  /** `values` draws each bar to scale; without it the bars are all the same height. */
+  | { kind: "months"; count: number; note?: string; values?: number[] }
   | { kind: "rank"; query: string; client: string }
   | { kind: "line"; ratio: number; from: string; to: string }
   | { kind: "range"; min: number; max: number; before: string; after: string }
@@ -615,12 +616,12 @@ const seo: PvService = {
     { label: "Usually costs", value: "From £750 a month. One-off audits from £1,000." },
     { label: "Usually takes", value: "6 to 12 months to pay back, and longer for very competitive terms." },
   ],
-  recent: "Fun Cases got 74% more clicks from Google in autumn 2026 than in autumn 2025.",
+  recent: "Fun Cases had 267,000 clicks from Google in the year to November 2026.",
   visual: "seo",
   hero: {
     title: ["SEO for", "Google and", "AI search"],
     brush: "AI search",
-    intro: "We're a web studio in Bracknell, Berkshire, doing SEO and GEO for online shops and service businesses: ranking on Google and being named in ChatGPT, Gemini and Perplexity answers. Fun Cases got 74% more clicks from Google in autumn 2026 than in autumn 2025. We fix the technical basics, then write content that answers what your customers search for.",
+    intro: "We're a web studio in Bracknell, Berkshire, doing SEO and GEO for online shops and service businesses: ranking on Google and being named in ChatGPT, Gemini and Perplexity answers. We fix the technical basics, then write content that answers what your customers search for. Fun Cases got 74% more clicks from Google in autumn 2026 than the year before, and clicks from people who hadn't searched for them by name more than doubled.",
   },
   forYou: {
     heading: "Businesses that want more search traffic",
@@ -657,19 +658,19 @@ const seo: PvService = {
     ],
   },
   proof: {
-    heading: "SEO results",
-    intro: "Rankings are for Google UK in the month shown, from our own rank checks and Google Search Console.",
+    heading: "Client results",
+    intro: "Clicks are from Google Search Console, all countries. The speed score is Google Lighthouse.",
     figures: [
-      { value: "#1", label: "Fun Cases on Google UK for 'funny phone cases' in July 2026.", draw: { kind: "rank", query: "funny phone cases", client: "Fun Cases" } },
-      { value: "#1", label: "Gieves & Hawkes on Google UK for 'luxury suits' in September 2026.", draw: { kind: "rank", query: "luxury suits", client: "Gieves & Hawkes" } },
-      { value: "+74%", label: "more clicks from Google for Fun Cases in September to November 2026 than in the same months of 2025.", draw: { kind: "line", ratio: 1.74, from: "Autumn 2025", to: "Autumn 2026" } },
+      { value: "267,000", label: "clicks from Google for Fun Cases in the year to November 2026.", draw: { kind: "months", count: 12, values: [27828, 24717, 15346, 17738, 17105, 17257, 17317, 20729, 28764, 26411, 25500, 28627] } },
+      { value: "+29%", label: "more clicks from Google for Sublishop in September to November 2026 than in the same months of 2025.", draw: { kind: "line", ratio: 1.29, from: "Autumn 2025", to: "Autumn 2026" } },
+      { value: "85", label: "Gieves & Hawkes mobile speed score out of 100, up from 64 before we rebuilt their store.", draw: { kind: "ring", value: 85, from: 64, note: "64 before" } },
     ],
     cases: ["fun-cases", "gieves-and-hawkes", "anyprint", "sublishop", "twisted-tailor"],
   },
   faqs: [
     {
       q: "What rankings are realistic?",
-      a: "It depends on the category and your starting point. Gieves & Hawkes were first on Google UK for 'luxury suits' in September 2026, and Fun Cases were first for 'funny phone cases' that July. Positions move from week to week, and broad terms with big retailers on them take longer.",
+      a: "It depends on the category and where you're starting from. Broad terms with big retailers on them take longer, and positions move from week to week. Your monthly report shows clicks as well. Fun Cases had 46,299 clicks from Google in autumn 2025 and 80,538 in autumn 2026.",
     },
     {
       q: "How long until SEO pays back?",

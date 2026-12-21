@@ -73,11 +73,11 @@ export function FigureDraw({ draw }: { draw?: FigureDrawing }) {
         </div>
       )}
       {draw.kind === "months" && (
-        <div className="pv-svc-f-bars pv-svc-f-bars--months">
+        <div className={`pv-svc-f-bars pv-svc-f-bars--months${draw.values ? " has-values" : ""}`}>
           {Array.from({ length: draw.count }, (_, i) => (
-            <span className="pv-svc-f-bar" key={i} style={{ ["--h" as string]: 1 }}><i className="is-accent" /></span>
+            <span className="pv-svc-f-bar" key={i} style={{ ["--h" as string]: draw.values ? draw.values[i] / Math.max(...draw.values) : 1 }}><i className="is-accent" /></span>
           ))}
-          <p className="pv-svc-f-months-note">{draw.note}</p>
+          {draw.note && <p className="pv-svc-f-months-note">{draw.note}</p>}
         </div>
       )}
       {draw.kind === "rank" && (

@@ -50,7 +50,7 @@ export const summaries: Record<string, Summary> = {
   "gieves-and-hawkes": {
     ask: "The first store we built for them, launched in 2024, had come to rely on twelve apps. Each one added a monthly fee and a render-blocking script, and could break when someone else updated it.",
     did: "We rebuilt the theme from scratch in two months and moved eight of those apps into the theme code. The in-house team can edit every section without a developer.",
-    changed: "Mobile Lighthouse went from 64 to 85 and the app bill dropped by £300 a month. Gieves were also first on Google UK for 'luxury suits' in September 2026.",
+    changed: "Mobile Lighthouse went from 64 to 85 and the app bill dropped by £300 a month. Google sent the site 167,000 clicks in the year to November 2026.",
   },
   anyprint: {
     ask: "ANYPRINT's WordPress site was slow. It had a heavy theme, too many plugins and an admin panel nobody enjoyed using.",
@@ -115,7 +115,7 @@ export const headlineFigures: Record<string, string[]> = {
   berrymae: ["68", "344", "3"],
   "architectural-fx": ["3", "128", "9"],
   "fun-cases": ["+300%", "30%", "−70%"],
-  "gieves-and-hawkes": ["+21", "£300", "#1"],
+  "gieves-and-hawkes": ["+21", "£300", "167,000"],
   anyprint: ["Lighthouse Performance", "Lighthouse Accessibility", "Lighthouse SEO"],
   sublishop: ["+240%", "2"],
   "twisted-tailor": ["8", "$250", "8 weeks"],

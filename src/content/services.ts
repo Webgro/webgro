@@ -436,14 +436,14 @@ export const services: Service[] = [
       kind: "statGroup",
       items: [
         {
-          eyebrow: "Google UK · Fun Cases",
-          value: "#1",
-          label: "for 'funny phone cases', July 2026",
+          eyebrow: "Fun Cases",
+          value: "267,000",
+          label: "clicks from Google in the year to November 2026",
         },
         {
-          eyebrow: "Google UK · Gieves & Hawkes",
-          value: "#1",
-          label: "for 'luxury suits', September 2026",
+          eyebrow: "Sublishop",
+          value: "+29%",
+          label: "clicks from Google, autumn 2026 against autumn 2025",
         },
         {
           eyebrow: "Fun Cases",
@@ -455,7 +455,7 @@ export const services: Service[] = [
     faqs: [
       {
         q: "What kind of rankings are realistic?",
-        a: "It depends on the category and your starting point. Gieves & Hawkes were first on Google UK for 'luxury suits' in September 2026, and Fun Cases were first for 'funny phone cases' that July. Positions move from week to week, and broad terms with big retailers on them take longer.",
+        a: "It depends on the category and where you're starting from. Broad terms with big retailers on them take longer, and positions move from week to week. Your monthly report shows clicks as well. Fun Cases had 46,299 clicks from Google in autumn 2025 and 80,538 in autumn 2026.",
       },
       {
         q: "How long until SEO pays back?",

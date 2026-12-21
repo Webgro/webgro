@@ -4,73 +4,56 @@ import { useRef } from "react";
 import { BrushBand } from "../BrushBand";
 import { useSceneOnly } from "./useSceneOnly";
 
-const boards = [
-  { query: "funny phone cases", client: "Fun Cases", note: "First on Google UK in July 2026." },
-  { query: "luxury suits", client: "Gieves & Hawkes", note: "First on Google UK in September 2026." },
+/** Clicks from Google search for funcases.com, all countries, from Search Console. Every bar is drawn to scale. */
+const MONTHS = [
+  { month: "September", before: 11341, after: 26411 },
+  { month: "October", before: 14147, after: 25500 },
+  { month: "November", before: 20811, after: 28627 },
 ];
-const OTHERS = 5;
+const MAX = Math.max(...MONTHS.map((m) => m.after));
+const show = (n: number) => n.toLocaleString("en-GB");
 
 /**
- * Two results pages. In each one the client's row starts at the bottom and
- * climbs to first place as you scroll, pushing the grey rows down as it
- * passes. Only the finishing positions are real, so nothing in between is
- * given a number.
+ * Three pairs of bars, last year in grey and this year in blue. The grey year
+ * stands first, then the blue bars rise past it.
  */
 export function SeoVisual({ still = false }: { still?: boolean }) {
   const root = useRef<HTMLDivElement>(null);
 
-  useSceneOnly(root, ({ inHero, timeline }) => {
+  useSceneOnly(root, ({ timeline }) => {
     const el = root.current!;
-    const gapB = inHero ? 1.4 : 0.18;
+    const q = (s: string) => el.querySelectorAll(s);
     const tl = timeline({
       defaults: { ease: "none" },
-      scrollTrigger: { trigger: el, start: "top 88%", end: "top 18%", scrub: 0.5 },
-    }, 1.32);
-
-    el.querySelectorAll<HTMLElement>(".pv-svc-seo-board").forEach((board, b) => {
-      const at = b * gapB;
-      const us = board.querySelector(".pv-svc-seo-row--us");
-      const others = board.querySelectorAll(".pv-svc-seo-row:not(.pv-svc-seo-row--us)");
-      const fill = board.querySelector(".pv-svc-seo-fill");
-      const label = board.querySelector(".pv-svc-seo-row--us strong");
-
-      tl.fromTo(us, { yPercent: OTHERS * 100 }, { yPercent: 0, duration: 1 }, at);
-      others.forEach((row, k) => {
-        tl.fromTo(row, { yPercent: -100 }, { yPercent: 0, duration: 1 / OTHERS, ease: "power1.inOut" }, at + (OTHERS - 1 - k) / OTHERS);
-      });
-      tl.fromTo(board.querySelector(".pv-svc-seo-climb"), { clipPath: "inset(100% -50% 0% -50%)" }, { clipPath: "inset(0% -50% 0% -50%)", duration: 1 }, at)
-        .fromTo(fill, { scaleX: 0 }, { scaleX: 1, duration: 0.22, ease: "power2.out" }, at + 1)
-        .fromTo(label, { color: "#0d0d0f" }, { color: "#ffffff", duration: 0.15 }, at + 1.02)
-        .fromTo(board.querySelector(".pv-svc-seo-note"), { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.25, ease: "power2.out" }, at + 1.05);
+      scrollTrigger: { trigger: el, start: "top 88%", end: "top 24%", scrub: 0.5 },
     });
+    tl.fromTo(q(".pv-svc-clicks-base"), { clipPath: "inset(-50% 100% -50% 0%)" }, { clipPath: "inset(-50% 0% -50% 0%)", duration: 0.5 }, 0)
+      .fromTo(q(".is-before i"), { scaleY: 0 }, { scaleY: 1, duration: 0.45, stagger: 0.12, ease: "power2.out" }, 0.15)
+      .fromTo(q(".is-before em"), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, stagger: 0.12 }, 0.45)
+      .fromTo(q(".is-after i"), { scaleY: 0 }, { scaleY: 1, duration: 0.6, stagger: 0.18, ease: "power2.out" }, 0.8)
+      .fromTo(q(".is-after em"), { autoAlpha: 0 }, { autoAlpha: 1, duration: 0.2, stagger: 0.18 }, 1.25)
+      .fromTo(q(".pv-svc-clicks-rise"), { autoAlpha: 0, y: 14 }, { autoAlpha: 1, y: 0, duration: 0.3, ease: "power2.out" }, 1.5);
   }, still);
 
   return (
-    <div className="pv-svc-seo" ref={root}>
-      {boards.map((b, bi) => (
-        <div className="pv-svc-seo-board" key={b.query}>
-          <p className="pv-svc-seo-bar">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5" /><path d="M16 16l4.5 4.5" /></svg>
-            <span>{b.query}</span>
-          </p>
-          <div className="pv-svc-seo-list">
-            <BrushBand className="pv-svc-seo-climb" vertical seed={bi + 6} />
-            <ol className="pv-svc-seo-nums" aria-hidden="true">
-              {Array.from({ length: OTHERS + 1 }, (_, i) => <li key={i}>{i + 1}</li>)}
-            </ol>
-            <ul className="pv-svc-seo-rows">
-              <li className="pv-svc-seo-row pv-svc-seo-row--us">
-                <span className="pv-svc-seo-fill" aria-hidden="true" />
-                <strong>{b.client}</strong>
-              </li>
-              {Array.from({ length: OTHERS }, (_, i) => (
-                <li className="pv-svc-seo-row" key={i} aria-hidden="true"><i style={{ width: `${62 - i * 7}%` }} /><i style={{ width: `${38 + ((i * 17) % 23)}%` }} /></li>
-              ))}
-            </ul>
-          </div>
-          <p className="pv-svc-seo-note">{b.note}</p>
+    <div className="pv-svc-clicks" ref={root}>
+      <div className="pv-svc-clicks-head">
+        <div>
+          <p className="pv-svc-clicks-title">Fun Cases, clicks from Google</p>
+          <p className="pv-svc-clicks-key"><span>2025</span><span className="is-after-key">2026</span></p>
         </div>
-      ))}
+        <strong className="pv-svc-clicks-rise">+74%</strong>
+      </div>
+      <div className="pv-svc-clicks-plot">
+        {MONTHS.map((m) => (
+          <div className="pv-svc-clicks-pair" key={m.month}>
+            <span className="pv-svc-clicks-bar is-before" style={{ ["--h" as string]: m.before / MAX }}><em>{show(m.before)}</em><i /></span>
+            <span className="pv-svc-clicks-bar is-after" style={{ ["--h" as string]: m.after / MAX }}><em>{show(m.after)}</em><i /></span>
+          </div>
+        ))}
+      </div>
+      <BrushBand className="pv-svc-clicks-base" seed={6} />
+      <div className="pv-svc-clicks-months" aria-hidden="true">{MONTHS.map((m) => <span key={m.month}>{m.month}</span>)}</div>
     </div>
   );
 }

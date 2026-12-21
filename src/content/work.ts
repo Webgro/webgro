@@ -216,10 +216,10 @@ export const caseStudies: CaseStudy[] = [
       {
         type: "section",
         eyebrow: "SEO",
-        heading: "First on Google UK for 'funny phone cases' in July 2026",
+        heading: "74% more clicks from Google",
         body: [
           "We built SEO into the rebuild from the start: content architecture, internal linking, technical foundations, and a content programme tied to the merchandising calendar.",
-          "Clicks from Google were up 74% in September to November 2026 compared with the same months in 2025.",
+          "The site had 80,538 clicks from Google in September to November 2026, against 46,299 in the same months of 2025. Clicks from people who hadn't searched for Fun Cases by name more than doubled.",
         ],
       },
       {
@@ -561,7 +561,7 @@ export const caseStudies: CaseStudy[] = [
         num: "02",
         label: "Marketing & SEO",
         description:
-          "Technical SEO and a content programme. Gieves were first on Google UK for 'luxury suits' in September 2026.",
+          "Technical SEO and a content programme for a store that had 167,000 clicks from Google in the year to November 2026.",
       },
       {
         type: "section",
@@ -577,14 +577,14 @@ export const caseStudies: CaseStudy[] = [
         type: "statGroup",
         items: [
           {
-            eyebrow: "Google UK, September 2026",
-            value: "#1",
-            label: "for 'luxury suits'",
+            eyebrow: "Year to November 2026",
+            value: "167,000",
+            label: "clicks from Google",
           },
           {
-            eyebrow: "Google UK, September 2026",
-            value: "#1",
-            label: "for 'luxury suits for men'",
+            eyebrow: "Year to November 2026",
+            value: "7 million",
+            label: "times shown in Google results",
           },
         ],
       },
