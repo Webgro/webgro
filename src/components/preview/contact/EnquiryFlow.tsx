@@ -24,6 +24,7 @@ import { SCENE_QUERY, STATIC_QUERY, useGsap } from "../useGsap";
 import "./enquiry.css";
 import { track } from "@/lib/analytics";
 import { leadSource } from "@/lib/lead-source";
+import { questionTopic, type CountedStep } from "@/lib/enquiry/topic";
 
 /**
  * The guided enquiry: one question at a time. Two fixed questions, then at
@@ -61,6 +62,19 @@ const toStepIn = ({ q, answer }: Answered): EnquiryStepIn => ({
   ...(q.hint ? { hint: q.hint } : {}),
   ...(q.sig ? { sig: q.sig } : {}),
 });
+
+/** GA4 form_step for visitors who accepted cookies, plus a cookie-free count on our server for everyone. */
+function trackStep(step: CountedStep) {
+  track("form_step", { form: "enquiry", step });
+  try {
+    const body = JSON.stringify({ step });
+    if (!navigator.sendBeacon?.("/api/enquiry/step", new Blob([body], { type: "application/json" }))) {
+      void fetch("/api/enquiry/step", { method: "POST", headers: { "content-type": "application/json" }, body, keepalive: true }).catch(() => undefined);
+    }
+  } catch {
+    // Counting must never get in the way of the form.
+  }
+}
 
 async function post<T>(url: string, body: unknown): Promise<T> {
   const controller = new AbortController();
@@ -220,8 +234,9 @@ export function EnquiryFlow({ onSent }: { onSent: (firstName: string) => void })
     setError(null);
     const steps: Answered[] = [...done, { q: current, answer: value, picked, text }];
     const skipped = value === PROJECT_SKIPPED;
-    const stepName = current.id === SERVICE_QUESTION.id ? "service" : skipped ? "project_skipped" : isProject ? "project" : "follow_up";
-    track("form_step", { form: "enquiry", step: stepName });
+    const stepName: CountedStep =
+      current.id === SERVICE_QUESTION.id ? "service" : skipped ? "project_skipped" : isProject ? "project" : `follow_up_${questionTopic(current)}`;
+    trackStep(stepName);
 
     // Someone who'd rather talk has told us enough. No follow-up, straight to their details.
     if (skipped) {
@@ -229,7 +244,7 @@ export function EnquiryFlow({ onSent }: { onSent: (firstName: string) => void })
       setStarted(true);
       setDone(steps);
       setPhase("contact");
-      track("form_step", { form: "enquiry", step: "contact_details" });
+      trackStep("contact_details");
       return;
     }
 
@@ -253,7 +268,7 @@ export function EnquiryFlow({ onSent }: { onSent: (firstName: string) => void })
       setDone(steps);
       if (next.done) {
         setPhase("contact");
-        track("form_step", { form: "enquiry", step: "contact_details" });
+        trackStep("contact_details");
       } else {
         setCurrent(next.step);
         setDraft(EMPTY);
@@ -338,11 +353,11 @@ export function EnquiryFlow({ onSent }: { onSent: (firstName: string) => void })
         onSent(contact.name.trim().split(/\s+/)[0] ?? "");
       }
       else {
-        track("form_step", { form: "enquiry", step: "send_failed" });
+        trackStep("send_failed");
         setError(result.error ?? GENERIC);
       }
     } catch (e) {
-      track("form_step", { form: "enquiry", step: "send_failed" });
+      trackStep("send_failed");
       setError(e instanceof Error ? e.message : GENERIC);
     } finally {
       setSending(false);

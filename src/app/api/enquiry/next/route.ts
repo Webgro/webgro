@@ -1,4 +1,6 @@
 import { nextQuestion } from "@/lib/enquiry/ai";
+import { questionTopic } from "@/lib/enquiry/topic";
+import { countStep } from "@/lib/lead-count";
 import { clientIp, rateLimited } from "@/lib/enquiry/rate-limit";
 import type { NextResponse } from "@/lib/enquiry/shared";
 import { StepError, StepsBody, trustSteps } from "@/lib/enquiry/validate";
@@ -38,6 +40,8 @@ export async function POST(req: Request) {
 
   try {
     const next: NextResponse = await nextQuestion(steps);
+    // Cookie-free count of which follow-up people are shown, e.g. asked_budget.
+    if (!next.done) await countStep(`asked_${questionTopic(next.step)}`);
     return json(next);
   } catch (err) {
     // If the model is unavailable, stop asking and move on to contact details.

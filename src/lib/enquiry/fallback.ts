@@ -35,7 +35,7 @@ const SETS: Record<FallbackSet, Draft[]> = {
       topic: "budget",
       question: "Roughly what budget do you have in mind?",
       inputType: "choice",
-      options: ["£4–8k", "£8–15k", "£15–25k", "£25k+", "Not sure yet"],
+      options: ["£1–5k", "£5–10k", "£10–25k", "£25k+", "Not sure yet"],
       hint: "Our WordPress builds usually cost £4,000 to £15,000, and Shopify rebuilds £5,000 to £25,000.",
     },
     {

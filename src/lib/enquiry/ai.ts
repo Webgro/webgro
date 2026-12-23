@@ -58,7 +58,7 @@ Rules:
 - Do not ask for anything already answered, or anything you can reasonably infer from earlier answers.
 - If an answer was vague, you may ask for the missing detail once. If the customer skipped a question, do not ask it again.
 - Use "choice" with two to five short options when the likely answers are predictable, such as a timeline or a budget band. The customer can always type their own answer as well, so do not add an "Other" option.
-- For a budget question, use "choice" with bands that suit the service and start at or near its lowest price above, and include "Not sure yet" as the last option. Use monthly bands for SEO, email marketing, PPC, social media and care plans, and one-off bands for websites, design and projects. For PPC, say the band is for fees and excludes ad spend.
+- For a budget question, use "choice" and include "Not sure yet" as the last option. Use monthly bands for SEO, email marketing, PPC, social media and care plans, starting at or near the service's lowest price above. Use one-off bands for websites, design and projects, and always start them with "£1–5k", for example "£1–5k", "£5–10k", "£10–25k", "£25k+", "Not sure yet". For PPC, say the band is for fees and excludes ad spend.
 - Use "yesno" for simple yes or no questions.
 - Otherwise use "text".
 - Add a short hint only when it helps the customer answer, for example examples of features. A hint may mention a typical price range when that helps the customer pick a budget band. Otherwise leave the hint empty.
