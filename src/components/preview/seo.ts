@@ -281,6 +281,11 @@ export const CASE_META: Record<string, Meta> = {
 };
 
 export const ARTICLE_META: Record<string, Meta> = {
+  "how-to-choose-a-wordpress-maintenance-company": {
+    title: "How to choose a WordPress maintenance company in the UK",
+    description:
+      "What a WordPress maintenance plan should cover, from updates and backups to out-of-hours problems, hosting and notice periods, and when you don't need one.",
+  },
   "nano-banana-pro-vs-nano-banana-3": {
     title: "Nano Banana Pro vs Nano Banana 3: Product Photos | Webgro",
     description:
