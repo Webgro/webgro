@@ -140,6 +140,11 @@ export const SERVICE_META: Record<string, Meta> = {
     description:
       "Technical SEO, content and GEO (generative engine optimisation) for Shopify and WordPress sites, so you show up in Google and in AI answers.",
   },
+  "shopify-seo": {
+    title: "Shopify SEO Agency, Bracknell | Webgro",
+    description:
+      "Shopify SEO for UK shops: collection and product pages, duplicate URLs, app bloat, speed, structured data and redirects. From £750 a month. Audits from £1,000.",
+  },
   marketing: {
     title: "Digital Marketing: PPC, Email & Social | Webgro",
     description:
@@ -175,6 +180,7 @@ export const SERVICE_PRICE: Record<string, StartingPrice> = {
   consultancy: { from: 400, unit: "DAY" },
   "bespoke-software": { from: 3000 },
   seo: { from: 750, unit: "MON" },
+  "shopify-seo": { from: 750, unit: "MON" },
   marketing: { from: 400, unit: "MON" },
   design: { from: 80, unit: "HUR" },
   "email-marketing": { from: 800, unit: "MON" },

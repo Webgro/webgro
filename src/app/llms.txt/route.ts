@@ -1,6 +1,6 @@
 import { caseStudies } from "@/content/work";
 import { articles } from "@/content/the-gro";
-import { pvBespokeSubs, pvServices, pvSubServices, pvWebsiteSubs } from "@/components/preview/services/content";
+import { pvBespokeSubs, pvSeoSubs, pvServices, pvSubServices, pvWebsiteSubs } from "@/components/preview/services/content";
 import { towns } from "@/components/preview/local/content";
 import { industries } from "@/components/preview/industries/content";
 import { ARTICLE_META, CASE_META, PREVIEW_ROBOTS, SERVICE_META } from "@/components/preview/seo";
@@ -25,6 +25,7 @@ const PRICES: Record<string, string> = {
   "automation-ai": "per project, usually £1k to £15k to build",
   "bespoke-software": "from £3,000 to build, plus a monthly charge for servers, storage and maintenance that depends on the build. Most builds take 8 to 10 weeks, including testing. Designed to save time and money, with AI built in where it helps. It can connect to most systems with an API or a file export, such as Shopify, WooCommerce, Xero, Sage, QuickBooks, Royal Mail, DPD, Klaviyo, Mailchimp, HubSpot, Zendesk, Slack and Microsoft 365, confirmed during scoping. After launch, feature requests are scoped, quoted and built",
   seo: "from £750 a month",
+  "shopify-seo": "from £750 a month, audits from £1,000",
   design: "£80 an hour",
   "email-marketing": "from £800 a month plus setup fees",
   ppc: "from £1,000 a month plus ad budget",
@@ -43,8 +44,8 @@ export function GET(request: Request) {
     return new Response("Not found", { status: 404 });
   }
 
-  const service = (s: { slug: string; name: string; parent?: string }) => {
-    const path = s.parent ? `/services/${s.parent}/${s.slug}` : `/services/${s.slug}`;
+  const service = (s: { slug: string; name: string; path: string }) => {
+    const path = s.path;
     const price = PRICES[s.slug] ? ` Price: ${PRICES[s.slug]}.` : "";
     return `- [${s.name}](${SITE}${path}): ${SERVICE_META[s.slug]?.description ?? ""}${price}`;
   };
@@ -61,6 +62,7 @@ ${pvServices.map(service).join("\n")}
 ${pvSubServices.map(service).join("\n")}
 ${pvWebsiteSubs.map(service).join("\n")}
 ${pvBespokeSubs.map(service).join("\n")}
+${pvSeoSubs.map(service).join("\n")}
 - [Care plans](${SITE}/care-plans): Monthly website care from £55 a month. WordPress £55, £120 or £250 a month with hosting included. Shopify £80, £300 or £600 a month with time for changes.
 
 ## Industries

@@ -46,7 +46,7 @@ export type PvService = {
   slug: string;
   /** Path on the live site. Always pass it through pv(). */
   path: string;
-  parent?: "marketing" | "bespoke-software" | "websites";
+  parent?: "marketing" | "bespoke-software" | "websites" | "seo";
   name: string;
   /** Used inside sentences, e.g. "Questions about ...". */
   lower: string;
@@ -692,6 +692,7 @@ const seo: PvService = {
     {
       q: "What does an SEO engagement include?",
       a: "A technical audit and fixes (schema, site speed, crawl and internal linking), content architecture (taxonomy, clusters, hub-and-spoke), keyword research (including prompt research for AI search), ongoing content production or editing, and monthly reporting on rankings, impressions and AI citations.",
+      link: { href: "/services/seo/shopify", label: "See how we do SEO for Shopify shops" },
     },
     {
       q: "Can you protect our rankings during a site migration?",
@@ -1469,6 +1470,7 @@ const shopifySites: PvService = {
     {
       q: "Can you work on a shop someone else built?",
       a: "Yes. We start with an audit of the theme and the apps, then fix what's slowing the shop down before adding anything new.",
+      link: { href: "/services/seo/shopify", label: "See our Shopify SEO service" },
     },
   ],
   start: {
@@ -1575,6 +1577,104 @@ const wordpressSites: PvService = {
   pairs: ["wordpress-plugins", "seo", "design"],
 };
 
+/* ── SEO's branch: Shopify SEO ──────────────────────────────────────────── */
+
+const shopifySeo: PvService = {
+  slug: "shopify-seo",
+  path: "/services/seo/shopify",
+  parent: "seo",
+  name: "Shopify SEO",
+  lower: "Shopify SEO",
+  say: "More visitors from Google to your Shopify collections and products.",
+  short: "SEO for Shopify shops, from collection copy and product titles to duplicate URLs, apps and speed.",
+  facts: [
+    { label: "Usually costs", value: "From £750 a month. One-off audits from £1,000." },
+    { label: "Usually takes", value: "6 to 12 months to pay back, and longer for very competitive terms." },
+  ],
+  recent: "Fun Cases, a Shopify shop, had 267,000 clicks from Google in the year to November 2026.",
+  visual: "seo",
+  hero: {
+    title: ["Shopify SEO", "for your", "collections and products"],
+    brush: "collections and products",
+    intro: "We do SEO for Shopify shops from our studio in Bracknell, Berkshire. Most of the work is on collection and product pages, and on the things Shopify does by default that hold a shop back, such as duplicate product URLs and apps loading scripts on every page. Fun Cases got 74% more clicks from Google in autumn 2026 than the year before.",
+  },
+  forYou: {
+    heading: "Shopify shops that want more from Google",
+    yes: [
+      "Shops whose collection pages have a title and a product grid and nothing else.",
+      "Shops that run a lot of apps and have seen speed scores drop.",
+      "Brands moving to Shopify from WooCommerce, Magento or WordPress that need to keep their rankings.",
+      "Shops spending most of their marketing on ads and getting few visits from search.",
+    ],
+    no: "SEO usually takes 6 to 12 months to pay back. If you need sales next month, paid ads are faster.",
+    noLink: { label: "See the PPC service", path: "/services/marketing/ppc" },
+  },
+  get: {
+    heading: "The Shopify work, page by page",
+    body: [
+      "Shopify handles a lot of the basics well, but a few of its defaults work against you. A product in three collections can be reached at four different addresses, the theme decides how headings and structured data are set out, and every app you install can add code to every page. We fix those first, because content written on top of them doesn't rank as well.",
+      "Then we work on the pages people land on from Google. Collection pages get copy that answers what someone searching that range wants to know, and product titles and descriptions get rewritten around the words customers search for. Internal links go from strong pages to the ones that need help.",
+      "If you're moving to Shopify, every old address gets a redirect to its new page before launch, and we check Search Console for missed ones in the weeks after. The same monthly report covers Google and the AI answer tools, as on our main SEO page.",
+    ],
+    items: [
+      "Collection page copy", "Product titles and descriptions", "Duplicate product URLs", "App audit and speed", "Structured data",
+      "Internal linking", "Redirects when moving platform", "Search Console checks", "GEO and AIEO",
+    ],
+  },
+  process: {
+    heading: "How Shopify SEO works",
+    total: "Most shops see it pay back in 6 to 12 months, and competitive ranges take longer. We agree what to expect at the start and report every month.",
+    stages: [
+      { name: "Audit", time: "One-off audits from £1,000", body: "We go through the theme, the apps, the collections and Search Console, then list what to fix and in what order." },
+      { name: "Theme and technical fixes", body: "Duplicate URLs, headings, structured data, speed and any apps that can be removed or replaced with theme code." },
+      { name: "Collections and products", body: "Copy for your main collections, rewritten product titles and descriptions, and links between them." },
+      { name: "Monthly reporting", body: "Clicks, positions and what we changed that month, with each change logged against the searches it was for." },
+    ],
+  },
+  proof: {
+    heading: "Shopify results",
+    intro: "All three are Shopify shops. Clicks are from Google Search Console, all countries. The speed score is Google Lighthouse.",
+    figures: [
+      { value: "+74%", label: "more clicks from Google for Fun Cases in September to November 2026 than in the same months of 2025.", draw: { kind: "bars", bars: [{ label: "2025", value: 46299 }, { label: "2026", value: 80538, accent: true }] } },
+      { value: "+29%", label: "more clicks from Google for Sublishop in September to November 2026 than in the same months of 2025.", draw: { kind: "bars", bars: [{ label: "2025", value: 4453 }, { label: "2026", value: 5788, accent: true }] } },
+      { value: "85", label: "Gieves & Hawkes mobile speed score out of 100, up from 64 after we rebuilt the store and replaced eight apps with theme code.", draw: { kind: "ring", value: 85, from: 64, note: "64 before" } },
+    ],
+    cases: ["fun-cases", "gieves-and-hawkes", "sublishop", "twisted-tailor"],
+  },
+  faqs: [
+    {
+      q: "Is Shopify bad for SEO?",
+      a: "No. Shopify shops rank well when the theme is set up properly and the pages have something to say. The common problems are duplicate product addresses, collection pages with no text, slow themes and too many apps, and all of them can be fixed.",
+    },
+    {
+      q: "Do you need to rebuild our theme?",
+      a: "Usually not. Most fixes can be made to the theme you have. We suggest a rebuild only when the theme is so slow or so heavily patched that fixing it would cost more. When we rebuilt the Gieves & Hawkes store, eight apps were replaced with theme code and the mobile speed score went from 64 to 85.",
+    },
+    {
+      q: "Can you look after SEO on a Shopify shop someone else built?",
+      a: "Yes. We start with an audit of the theme, the apps and Search Console, so we know what we're working with before we quote a monthly plan.",
+    },
+    {
+      q: "Will moving to Shopify lose our rankings?",
+      a: "It doesn't have to. Every page Google knows about needs a redirect to its new address, and the titles, descriptions and content have to come across too. We map the redirects before launch and check Search Console for errors afterwards.",
+      link: { href: "/services/websites/shopify", label: "See how we move shops to Shopify" },
+    },
+    {
+      q: "Do you work on Shopify Plus?",
+      a: "Yes. The SEO work is the same on Plus, which adds checkout and B2B features but doesn't change how pages rank.",
+    },
+    {
+      q: "How much does Shopify SEO cost?",
+      a: "From £750 a month, with one-off audits from £1,000. We'll give you a fixed monthly figure once we've seen the shop.",
+    },
+  ],
+  start: {
+    heading: "Start with a 30-minute call",
+    body: "Tell us about the shop and what you sell. We'll look at it in Search Console first, then quote.",
+  },
+  pairs: ["seo", "shopify", "consultancy"],
+};
+
 /* ── Lookups ────────────────────────────────────────────────────────────── */
 
 /** The seven top-level services, in the order they appear on the index. */
@@ -1605,7 +1705,10 @@ export const pvBespokeMenu: Pick<PvService, "slug" | "path" | "name">[] = [
   ...pvBespokeSubs,
 ];
 
-const all = [...pvServices, ...pvSubServices, ...pvBespokeSubs, ...pvWebsiteSubs];
+/** SEO's one branch. Not in the menus (Michael decides that), only linked from pages. */
+export const pvSeoSubs: PvService[] = [shopifySeo];
+
+const all = [...pvServices, ...pvSubServices, ...pvBespokeSubs, ...pvWebsiteSubs, ...pvSeoSubs];
 
 export function getPvService(slug: string): PvService | undefined {
   return pvServices.find((s) => s.slug === slug);
@@ -1621,6 +1724,11 @@ export function getBespokeSub(slug: string): PvService | undefined {
 
 export function getWebsiteSub(slug: string): PvService | undefined {
   return pvWebsiteSubs.find((s) => s.slug === slug);
+}
+
+/** SEO branches are looked up by the last part of their path, as their slugs are taken elsewhere ("shopify"). */
+export function getSeoSub(sub: string): PvService | undefined {
+  return pvSeoSubs.find((s) => s.path === `/services/seo/${sub}`);
 }
 
 export function getAnyPvService(slug: string): PvService | undefined {
