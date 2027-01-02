@@ -94,7 +94,7 @@ export const towns: Town[] = [
     slug: "bracknell",
     name: "Bracknell",
     meta: {
-      title: "Web Designers and SEO in Bracknell | Webgro",
+      title: "Web Design and SEO Company in Bracknell | Webgro",
       description:
         "Shopify and WordPress websites and local SEO from a four-person studio at 12 Longshot Lane, Bracknell. Meet the team at the office. Websites from £4,000.",
     },
@@ -304,7 +304,7 @@ export const towns: Town[] = [
     slug: "wokingham",
     name: "Wokingham",
     meta: {
-      title: "Web Design Wokingham | WordPress & Shopify Websites | Webgro",
+      title: "Website Design in Wokingham | WordPress & Shopify | Webgro",
       description:
         "WordPress and Shopify websites for Wokingham businesses, from a small studio in Bracknell about 15 minutes away. Websites from £4,000, care from £55 a month.",
     },
@@ -407,9 +407,9 @@ export const towns: Town[] = [
     slug: "windsor",
     name: "Windsor",
     meta: {
-      title: "Web Design Windsor | Shopify & WordPress Websites | Webgro",
+      title: "Website Design in Windsor | Shopify & WordPress | Webgro",
       description:
-        "Shopify and WordPress websites, online booking and social media for Windsor businesses, from our Bracknell studio about 25 minutes away.",
+        "Website design for Windsor businesses, from our Bracknell studio about 25 minutes away. Shopify and WordPress sites, online booking and social media.",
     },
     areaType: "City",
     drive: "About 25 min",
@@ -501,9 +501,9 @@ export const towns: Town[] = [
     slug: "maidenhead",
     name: "Maidenhead",
     meta: {
-      title: "Web Design Maidenhead | Shopify & WordPress Sites | Webgro",
+      title: "Website Design in Maidenhead | Shopify & WordPress | Webgro",
       description:
-        "Shopify and WordPress websites, Google Ads and email marketing for Maidenhead businesses, from our studio in Bracknell about 25 minutes away.",
+        "Website design for Maidenhead businesses, from our studio in Bracknell about 25 minutes away. Shopify and WordPress sites, Google Ads and email marketing.",
     },
     areaType: "City",
     drive: "About 25 min",

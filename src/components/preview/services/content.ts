@@ -1442,6 +1442,7 @@ const shopifySites: PvService = {
     {
       q: "How much does a Shopify website cost?",
       a: "A Shopify rebuild usually costs between £5k and £25k, depending on the number of templates, the custom features and whether you're on Shopify Plus. We scope the work before we quote, and the discovery call is free.",
+      link: { href: "/the-gro/how-to-choose-a-shopify-agency", label: "Read our guide: how to choose a Shopify agency in the UK" },
     },
     {
       q: "How long does a Shopify build take?",

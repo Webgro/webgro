@@ -282,9 +282,9 @@ export const CASE_META: Record<string, Meta> = {
 
 export const ARTICLE_META: Record<string, Meta> = {
   "nano-banana-pro-vs-nano-banana-3": {
-    title: "Nano Banana Pro vs Nano Banana 3: Product Photos | Webgro",
+    title: "Nano Banana 3 vs Pro: Which Is Better for Product Photos?",
     description:
-      "Nano Banana Pro vs Nano Banana 3, tested on the same product shots: logo and text accuracy, background swaps, colour changes, layers, speed and cost per image.",
+      "We ran the same product shots through Nano Banana 3 and Nano Banana Pro and compared logo and text accuracy, background swaps, colour changes, speed and cost.",
   },
   "shopify-plus-pricing": {
     title: "Shopify Plus Pricing and When It's Worth It | Webgro",

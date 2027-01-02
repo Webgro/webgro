@@ -294,7 +294,7 @@ export const articles: Article[] = [
         "Your team needs to run the shop day to day without a developer.",
       ] },
       { type: "h2", text: "Where to start" },
-      { type: "p", text: "Write down what the site has to do in its first year: how many products, how much content, who will run it and what it has to connect to. That usually makes the choice clear. If it doesn't, we're happy to talk it through. We build on both, so we'll tell you which we'd pick for your business and why. See our [Shopify websites](/services/websites/shopify) and [WordPress websites](/services/websites/wordpress) pages, or [get in touch](/contact)." },
+      { type: "p", text: "Write down what the site has to do in its first year: how many products, how much content, who will run it and what it has to connect to. That usually makes the choice clear. If it doesn't, we're happy to talk it through. We build on both, so we'll tell you which we'd pick for your business and why. See our [Shopify websites](/services/websites/shopify) and [WordPress websites](/services/websites/wordpress) pages, or [get in touch](/contact). If you pick Shopify, our guide to [choosing a Shopify agency](/the-gro/how-to-choose-a-shopify-agency) covers what to ask before you hire one." },
     ],
   },
   {
