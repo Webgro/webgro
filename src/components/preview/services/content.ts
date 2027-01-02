@@ -399,7 +399,7 @@ const automation: PvService = {
   hero: {
     title: ["AI tools and", "automations built into", "your systems"],
     brush: "your systems",
-    intro: "We're a studio in Bracknell, Berkshire, building AI tools and automations for UK businesses that run on Shopify, spreadsheets and separate apps. They sync your shop, stock and accounts, pass work to the right person and draft replies for a person to approve. AI customer service saves Fun Cases and Twisted Tailor 50 to 70% of their support hours.",
+    intro: "We're an AI automation studio in Bracknell, Berkshire, building AI tools and automations for UK businesses that run on Shopify, spreadsheets and separate apps. They sync your shop, stock and accounts, pass work to the right person and draft replies for a person to approve. AI customer service saves Fun Cases and Twisted Tailor 50 to 70% of their support hours.",
   },
   forYou: {
     heading: "Teams spending hours on repetitive work",
@@ -509,7 +509,7 @@ const bespoke: PvService = {
   hero: {
     title: ["Bespoke software", "built around", "your business"],
     brush: "your business",
-    intro: "We're a studio in Bracknell, Berkshire, building bespoke software for UK businesses that have outgrown spreadsheets: portals, quoting tools, helpdesks and stock systems your team uses every day. The Fun Cases software saves 20 hours a day, and ANYPRINT's quote desk saves 8 hours a week. AI is built in where it helps, with a person approving what goes out.",
+    intro: "We're a studio in Bracknell, Berkshire, doing bespoke software development for UK businesses that have outgrown spreadsheets: portals, quoting tools, helpdesks and stock systems your team uses every day. The Fun Cases software saves 20 hours a day, and ANYPRINT's quote desk saves 8 hours a week. AI is built in where it helps, with a person approving what goes out.",
   },
   forYou: {
     heading: "Businesses that have outgrown spreadsheets and separate apps",
@@ -584,6 +584,10 @@ const bespoke: PvService = {
     {
       q: "Who can see what?",
       a: "Each person has their own login with a role, and access to only the tools they need. In the Fun Cases software, stock planning is open to admins only, and the warehouse scanner screens are a separate permission.",
+    },
+    {
+      q: "Is bespoke software the same as custom software?",
+      a: "Yes. Bespoke software, custom software and custom-built software all mean software written for one business instead of bought off the shelf. Off-the-shelf software costs less to start with and suits a standard process. Bespoke is worth it when your process doesn't fit, or when you're paying for several apps that each do part of the job and don't share data.",
     },
     {
       q: "How long does a build take?",

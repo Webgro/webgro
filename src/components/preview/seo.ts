@@ -106,12 +106,12 @@ export const SERVICE_META: Record<string, Meta> = {
       "Senior eCommerce advice for growing online shops: audits, platform decisions and a clear plan of what to fix first, without a full-time hire.",
   },
   "automation-ai": {
-    title: "AI & Automation for Online Businesses | Webgro",
+    title: "AI Automation Agency in the UK | Webgro",
     description:
       "Custom AI tools and automations built into your Shopify stack, for customer service, product content, stock planning and scheduled jobs.",
   },
   "bespoke-software": {
-    title: "Bespoke Software Development for Online Businesses | Webgro",
+    title: "Bespoke Software Development in the UK | Webgro",
     description:
       "Bespoke software from £3,000, designed to save time and money, with AI built in where it helps and integrations with the systems you already use.",
   },
